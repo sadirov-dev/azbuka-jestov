@@ -1,0 +1,6 @@
+# Tested with Python 3.12. MediaPipe 0.10.21 provides mp.solutions.hands.
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+Pillow==13.0.0
+protobuf==4.25.9
